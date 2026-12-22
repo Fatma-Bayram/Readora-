@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitapları Keşfet | Readora</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">rea<span>dora.</span></a>
+    <nav>
+        <a href="/">Ana Sayfa</a>
+        <a href="/kitaplar" class="active">Kitapları Keşfet</a>
+        <a href="/ekle">Kitap Ekle</a>
+        <a href="/hakkinda">Hakkında</a>
+    </nav>
+</header>
+
+<main class="catalog">
+    <section class="catalog-heading">
+        <span class="tag">📚 READORA KOLEKSİYONU</span>
+        <h1>Kitap dünyasını <span>keşfet!</span></h1>
+        <p>Yeni favori kitabını bulmak için koleksiyonumuza göz at.</p>
+    </section>
+
+    <section class="search-area">
+        <input type="text" id="searchInput" placeholder="Kitap adıyla ara...">
+        <button id="clearButton" type="button">Temizle</button>
+        <p id="resultCount">Kitaplar yükleniyor...</p>
+    </section>
+
+    <section id="bookList" class="book-grid"></section>
+    <p id="emptyMessage" class="empty-message" hidden>Aradığın kitap bulunamadı. Başka bir isim dene. 🌸</p>
+</main>
+
+<footer>
+    <a href="/" class="logo">rea<span>dora.</span></a>
+    <p>Her sayfa yeni bir dünya. © 2026 Readora</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

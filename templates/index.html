@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readora | Her Sayfa Yeni Bir Dünya</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">rea<span>dora.</span></a>
+
+    <nav>
+        <a href="/" class="active">Ana Sayfa</a>
+        <a href="/kitaplar">Kitapları Keşfet</a>
+        <a href="/ekle">Kitap Ekle</a>
+        <a href="/hakkinda">Hakkında</a>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="tag">📚 KİTAP SEVERLERİN YENİ ADRESİ</span>
+            <h1>Her sayfa<br>yeni bir <span>dünya.</span></h1>
+            <p>
+                Yeni hikâyeler keşfet, favori kitaplarını bul
+                ve okuma yolculuğuna bizimle başla.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/kitaplar" class="btn-primary">Kitapları Keşfet →</a>
+                <a href="/ekle" class="btn-secondary">Kitap Öner</a>
+            </div>
+        </div>
+
+        <div class="hero-art">
+            <div class="book-emoji">📖</div>
+            <div class="floating one">✨</div>
+            <div class="floating two">🌸</div>
+            <div class="floating three">⭐</div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div>
+            <h2>{{ book_count }}</h2>
+            <p>Keşfedilmeyi Bekleyen Kitap</p>
+        </div>
+        <div>
+            <h2>∞</h2>
+            <p>Yeni Dünyalar</p>
+        </div>
+        <div>
+            <h2>💜</h2>
+            <p>Kitap Tutkusu</p>
+        </div>
+    </section>
+
+    <section class="welcome">
+        <span class="tag">OKUMA YOLCULUĞUN BAŞLASIN</span>
+        <h2>Bir kitap seç, yeni bir dünyaya adım at.</h2>
+        <p>Readora'da farklı türlerden kitapları keşfedebilir ve kendi önerilerini paylaşabilirsin.</p>
+        <a href="/kitaplar" class="btn-primary">Koleksiyonu Gör</a>
+    </section>
+</main>
+
+<footer>
+    <a href="/" class="logo">rea<span>dora.</span></a>
+    <p>Her sayfa yeni bir dünya. © 2026 Readora</p>
+</footer>
+
+</body>
+</html>

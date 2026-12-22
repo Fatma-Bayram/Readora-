@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitap Ekle | Readora</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">rea<span>dora.</span></a>
+    <nav>
+        <a href="/">Ana Sayfa</a>
+        <a href="/kitaplar">Kitapları Keşfet</a>
+        <a href="/ekle" class="active">Kitap Ekle</a>
+        <a href="/hakkinda">Hakkında</a>
+    </nav>
+</header>
+
+<main class="add-page">
+    <section class="add-heading">
+        <span class="tag">🌸 KİTAP TOPLULUĞUMUZA KATIL</span>
+        <h1>Sevdiğin kitabı <span>paylaş!</span></h1>
+        <p>Yeni bir kitap önerisiyle başka bir okuyucunun dünyasını değiştirebilirsin.</p>
+    </section>
+
+    <form id="bookForm" class="book-form">
+        <label for="title">Kitap Adı</label>
+        <input type="text" id="title" placeholder="Kitabın adını yaz..." required>
+
+        <label for="author">Yazar</label>
+        <input type="text" id="author" placeholder="Yazarın adı..." required>
+
+        <label for="category">Kategori</label>
+        <select id="category" required>
+            <option value="">Kategori seç</option>
+            <option>Roman</option>
+            <option>Klasik</option>
+            <option>Fantastik</option>
+            <option>Bilim Kurgu</option>
+            <option>Polisiye</option>
+            <option>Psikoloji</option>
+            <option>Macera</option>
+            <option>Diğer</option>
+        </select>
+
+        <label for="description">Kitap Açıklaması</label>
+        <textarea id="description" rows="5" placeholder="Kitabı kısaca tanıt..." required></textarea>
+
+        <button type="submit" class="btn-primary">Kitabı Paylaş ✨</button>
+        <p id="formMessage" role="status"></p>
+    </form>
+</main>
+
+<footer>
+    <a href="/" class="logo">rea<span>dora.</span></a>
+    <p>Her sayfa yeni bir dünya. © 2026 Readora</p>
+</footer>
+
+<script src="{{ url_for('static', filename='add.js') }}"></script>
+</body>
+</html>

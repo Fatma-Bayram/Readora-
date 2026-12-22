@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakkında | Readora</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="/" class="logo">rea<span>dora.</span></a>
+    <nav>
+        <a href="/">Ana Sayfa</a>
+        <a href="/kitaplar">Kitapları Keşfet</a>
+        <a href="/ekle">Kitap Ekle</a>
+        <a href="/hakkinda" class="active">Hakkında</a>
+    </nav>
+</header>
+
+<main class="about-page">
+    <span class="tag">💜 BİZ KİMİZ?</span>
+    <h1>Her okuyucu için <span>yeni bir dünya.</span></h1>
+
+    <p>
+        Readora, kitap okumayı seven insanların yeni eserler keşfetmesi,
+        kitaplar hakkında bilgi edinmesi ve kendi önerilerini paylaşması
+        için hazırlanmış bir kitap keşif platformudur.
+    </p>
+
+    <p>
+        Amacımız farklı türlerdeki kitapları bir araya getirerek
+        okuyucuların kendi ilgi alanlarına uygun eserleri bulmasını
+        kolaylaştırmaktır.
+    </p>
+
+    <div class="about-emoji">📚 ✨ 🌸</div>
+
+    <a href="/kitaplar" class="btn-primary">Kitapları Keşfet</a>
+</main>
+
+<footer>
+    <a href="/" class="logo">rea<span>dora.</span></a>
+    <p>Her sayfa yeni bir dünya. © 2026 Readora</p>
+</footer>
+
+</body>
+</html>
